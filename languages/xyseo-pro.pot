@@ -1,0 +1,1083 @@
+# Translation Template for 星耀云SEO专业版
+# Copyright (C) 2025 星耀云
+# This file is distributed under the same license as the 星耀云SEO专业版 package.
+#
+# TRANSLATORS:
+# This is the translation template file. Copy this file to create new translations.
+# For example: xyseo-pro-fr_FR.po for French translation.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 星耀云SEO专业版 3.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/sgvps-cn\n"
+"POT-Creation-Date: 2025-01-03 00:00+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Kiro\n"
+
+# ============ 插件信息 ============
+msgctxt "Plugin Name"
+msgid "星耀云SEO专业版"
+msgstr ""
+
+msgctxt "Plugin Description"
+msgid "全新架构的WordPress SEO优化插件，支持搜索引擎推送、站点地图生成、元数据管理、内链优化、死链检测、蜘蛛追踪等核心功能。完美兼容PHP 7.2+和MySQL 5.6+环境。"
+msgstr ""
+
+msgctxt "Plugin Author"
+msgid "星耀云"
+msgstr ""
+
+# ============ 通用文本 ============
+msgid "控制面板"
+msgstr ""
+
+msgid "配置推送"
+msgstr ""
+
+msgid "管理内链"
+msgstr ""
+
+msgid "查看日志"
+msgstr ""
+
+msgid "查看Sitemap"
+msgstr ""
+
+msgid "系统设置"
+msgstr ""
+
+msgid "保存设置"
+msgstr ""
+
+msgid "保存"
+msgstr ""
+
+msgid "取消"
+msgstr ""
+
+msgid "删除"
+msgstr ""
+
+msgid "编辑"
+msgstr ""
+
+msgid "确定"
+msgstr ""
+
+msgid "取消操作"
+msgstr ""
+
+msgid "操作成功"
+msgstr ""
+
+msgid "操作失败"
+msgstr ""
+
+msgid "加载中"
+msgstr ""
+
+msgid "处理中"
+msgstr ""
+
+msgid "生成中"
+msgstr ""
+
+msgid "删除中"
+msgstr ""
+
+# ============ 统计数据 ============
+msgid "总推送次数"
+msgstr ""
+
+msgid "成功推送"
+msgstr ""
+
+msgid "蜘蛛访问（今日）"
+msgstr ""
+
+msgid "内链关键词"
+msgstr ""
+
+msgid "总访问量"
+msgstr ""
+
+msgid "今日访问"
+msgstr ""
+
+msgid "新访客"
+msgstr ""
+
+msgid "独立IP"
+msgstr ""
+
+msgid "本周访问"
+msgstr ""
+
+msgid "蜘蛛种类"
+msgstr ""
+
+# ============ 功能模块 ============
+msgid "百度推送"
+msgstr ""
+
+msgid "Google推送"
+msgstr ""
+
+msgid "Bing推送"
+msgstr ""
+
+msgid "站点地图"
+msgstr ""
+
+msgid "自动内链"
+msgstr ""
+
+msgid "蜘蛛追踪"
+msgstr ""
+
+msgid "流量统计"
+msgstr ""
+
+msgid "图片Alt优化"
+msgstr ""
+
+# ============ 功能状态 ============
+msgid "已启用"
+msgstr ""
+
+msgid "未启用"
+msgstr ""
+
+msgid "启用"
+msgstr ""
+
+msgid "禁用"
+msgstr ""
+
+# ============ 推送配置 ============
+msgid "推送配置"
+msgstr ""
+
+msgid "配置各搜索引擎的API密钥，启用后新发布的文章将自动推送。"
+msgstr ""
+
+msgid "API Token"
+msgstr ""
+
+msgid "访问百度站长平台获取推送接口Token"
+msgstr ""
+
+msgid "启用百度推送"
+msgstr ""
+
+msgid "推送限制"
+msgstr ""
+
+msgid "每次推送的最大数量（最多100条）"
+msgstr ""
+
+msgid "立即批量推送"
+msgstr ""
+
+msgid "API Key"
+msgstr ""
+
+msgid "访问Google Search Console生成API密钥"
+msgstr ""
+
+msgid "启用Google推送"
+msgstr ""
+
+msgid "访问Bing Webmaster Tools获取API密钥"
+msgstr ""
+
+msgid "启用Bing推送"
+msgstr ""
+
+# ============ 站点地图 ============
+msgid "站点地图管理"
+msgstr ""
+
+msgid "自动生成XML站点地图，帮助搜索引擎更好地索引您的网站内容。"
+msgstr ""
+
+msgid "站点地图信息"
+msgstr ""
+
+msgid "站点地图URL"
+msgstr ""
+
+msgid "最后更新时间"
+msgstr ""
+
+msgid "包含URL数量"
+msgstr ""
+
+msgid "文件大小"
+msgstr ""
+
+msgid "生成设置"
+msgstr ""
+
+msgid "启用自动生成"
+msgstr ""
+
+msgid "发布或更新内容时自动更新站点地图"
+msgstr ""
+
+msgid "包含文章"
+msgstr ""
+
+msgid "包含页面"
+msgstr ""
+
+msgid "包含分类"
+msgstr ""
+
+msgid "包含标签"
+msgstr ""
+
+msgid "默认更新频率"
+msgstr ""
+
+msgid "总是"
+msgstr ""
+
+msgid "每小时"
+msgstr ""
+
+msgid "每天"
+msgstr ""
+
+msgid "每周"
+msgstr ""
+
+msgid "每月"
+msgstr ""
+
+msgid "每年"
+msgstr ""
+
+msgid "从不"
+msgstr ""
+
+msgid "默认优先级"
+msgstr ""
+
+msgid "手动操作"
+msgstr ""
+
+msgid "立即生成站点地图"
+msgstr ""
+
+msgid "提交到搜索引擎"
+msgstr ""
+
+msgid "清除站点地图缓存"
+msgstr ""
+
+# ============ 内链管理 ============
+msgid "内链优化"
+msgstr ""
+
+msgid "自动为文章内容中的关键词添加内链，提升网站SEO效果。"
+msgstr ""
+
+msgid "内链设置"
+msgstr ""
+
+msgid "启用自动内链"
+msgstr ""
+
+msgid "在文章内容中自动将关键词替换为链接"
+msgstr ""
+
+msgid "单篇文章最大链接数"
+msgstr ""
+
+msgid "每篇文章最多添加的内链数量"
+msgstr ""
+
+msgid "同一关键词最大出现次数"
+msgstr ""
+
+msgid "同一个关键词在文章中最多添加链接的次数"
+msgstr ""
+
+msgid "添加nofollow属性"
+msgstr ""
+
+msgid "为内链添加rel=\"nofollow\"属性"
+msgstr ""
+
+msgid "在新窗口打开"
+msgstr ""
+
+msgid "内链在新窗口或新标签页中打开"
+msgstr ""
+
+msgid "区分大小写"
+msgstr ""
+
+msgid "关键词匹配时区分大小写"
+msgstr ""
+
+msgid "关键词管理"
+msgstr ""
+
+msgid "管理自动内链的关键词和对应的URL。"
+msgstr ""
+
+msgid "添加关键词"
+msgstr ""
+
+msgid "关键词"
+msgstr ""
+
+msgid "输入关键词"
+msgstr ""
+
+msgid "目标URL"
+msgstr ""
+
+msgid "https://example.com/target-page"
+msgstr ""
+
+msgid "关键词链接到的目标URL"
+msgstr ""
+
+msgid "链接标题"
+msgstr ""
+
+msgid "链接提示文本"
+msgstr ""
+
+msgid "鼠标悬停时显示的提示文本"
+msgstr ""
+
+msgid "已添加的关键词"
+msgstr ""
+
+msgid "暂无关键词，请添加。"
+msgstr ""
+
+msgid "状态"
+msgstr ""
+
+msgid "批量操作"
+msgstr ""
+
+msgid "重建所有文章的内链"
+msgstr ""
+
+msgid "清除所有文章的内链"
+msgstr ""
+
+# ============ 日志查看 ============
+msgid "操作日志"
+msgstr ""
+
+msgid "查看插件的所有操作日志，包括推送、蜘蛛访问、流量统计等。"
+msgstr ""
+
+msgid "日志筛选"
+msgstr ""
+
+msgid "日志类型"
+msgstr ""
+
+msgid "全部"
+msgstr ""
+
+msgid "推送日志"
+msgstr ""
+
+msgid "蜘蛛日志"
+msgstr ""
+
+msgid "流量日志"
+msgstr ""
+
+msgid "错误日志"
+msgstr ""
+
+msgid "时间范围"
+msgstr ""
+
+msgid "搜索关键词"
+msgstr ""
+
+msgid "URL、IP、消息等..."
+msgstr ""
+
+msgid "筛选"
+msgstr ""
+
+msgid "重置"
+msgstr ""
+
+msgid "日志统计"
+msgstr ""
+
+msgid "日志列表"
+msgstr ""
+
+msgid "没有找到符合条件的日志。"
+msgstr ""
+
+msgid "类型"
+msgstr ""
+
+msgid "内容"
+msgstr ""
+
+msgid "时间"
+msgstr ""
+
+msgid "查看详情"
+msgstr ""
+
+msgid "URL"
+msgstr ""
+
+msgid "引擎"
+msgstr ""
+
+msgid "蜘蛛"
+msgstr ""
+
+msgid "IP"
+msgstr ""
+
+msgid "User Agent"
+msgstr ""
+
+msgid "设备"
+msgstr ""
+
+msgid "清除30天前的日志"
+msgstr ""
+
+msgid "清除所有日志"
+msgstr ""
+
+msgid "导出日志"
+msgstr ""
+
+msgid "日志详情"
+msgstr ""
+
+# ============ 蜘蛛追踪 ============
+msgid "蜘蛛追踪"
+msgstr ""
+
+msgid "追踪和统计搜索引擎蜘蛛的访问情况，了解网站收录状态。"
+msgstr ""
+
+msgid "总访问次数"
+msgstr ""
+
+msgid "搜索引擎统计"
+msgstr ""
+
+msgid "占比"
+msgstr ""
+
+msgid "最后访问"
+msgstr ""
+
+msgid "访问趋势（最近7天）"
+msgstr ""
+
+msgid "最近访问记录"
+msgstr ""
+
+msgid "筛选搜索引擎"
+msgstr ""
+
+msgid "访问页面"
+msgstr ""
+
+msgid "追踪设置"
+msgstr ""
+
+msgid "启用蜘蛛追踪"
+msgstr ""
+
+msgid "记录搜索引擎蜘蛛的访问信息"
+msgstr ""
+
+msgid "日志保留天数"
+msgstr ""
+
+msgid "超过此天数的日志将被自动删除"
+msgstr ""
+
+msgid "忽略IP列表"
+msgstr ""
+
+msgid "这些IP的访问将不会被记录"
+msgstr ""
+
+# ============ 流量统计 ============
+msgid "流量统计"
+msgstr ""
+
+msgid "统计和分析网站访问流量，了解用户行为和访问来源。"
+msgstr ""
+
+msgid "设备统计"
+msgstr ""
+
+msgid "桌面端"
+msgstr ""
+
+msgid "移动端"
+msgstr ""
+
+msgid "平板"
+msgstr ""
+
+msgid "访问来源"
+msgstr ""
+
+msgid "直接访问"
+msgstr ""
+
+msgid "浏览器统计"
+msgstr ""
+
+msgid "来源"
+msgstr ""
+
+msgid "是否新访客"
+msgstr ""
+
+msgid "是"
+msgstr ""
+
+msgid "否"
+msgstr ""
+
+msgid "筛选设备"
+msgstr ""
+
+msgid "日期范围"
+msgstr ""
+
+msgid "统计设置"
+msgstr ""
+
+msgid "启用流量统计"
+msgstr ""
+
+msgid "记录网站访问流量信息"
+msgstr ""
+
+msgid "排除搜索引擎蜘蛛"
+msgstr ""
+
+msgid "排除搜索引擎蜘蛛的访问统计"
+msgstr ""
+
+msgid "排除管理员"
+msgstr ""
+
+msgid "排除已登录管理员的访问统计"
+msgstr ""
+
+# ============ 系统设置 ============
+msgid "系统设置"
+msgstr ""
+
+msgid "配置插件的全局设置和选项。"
+msgstr ""
+
+msgid "基本设置"
+msgstr ""
+
+msgid "网站名称"
+msgstr ""
+
+msgid "用于SEO标题的网站名称"
+msgstr ""
+
+msgid "网站描述"
+msgstr ""
+
+msgid "网站的默认描述信息"
+msgstr ""
+
+msgid "网站关键词"
+msgstr ""
+
+msgid "多个关键词用逗号分隔"
+msgstr ""
+
+msgid "默认OG图片"
+msgstr ""
+
+msgid "选择图片"
+msgstr ""
+
+msgid "社交媒体分享时使用的默认图片"
+msgstr ""
+
+msgid "元数据设置"
+msgstr ""
+
+msgid "标题格式"
+msgstr ""
+
+msgid "可用标签: %title%, %site_name%, %category%, %date%"
+msgstr ""
+
+msgid "描述格式"
+msgstr ""
+
+msgid "可用标签: %excerpt%, %content%"
+msgstr ""
+
+msgid "标题最大长度"
+msgstr ""
+
+msgid "标题的最大字符数（推荐60）"
+msgstr ""
+
+msgid "描述最大长度"
+msgstr ""
+
+msgid "描述的最大字符数（推荐160）"
+msgstr ""
+
+msgid "性能设置"
+msgstr ""
+
+msgid "启用缓存"
+msgstr ""
+
+msgid "启用缓存以提高性能"
+msgstr ""
+
+msgid "缓存时长（秒）"
+msgstr ""
+
+msgid "缓存数据的保留时间（秒）"
+msgstr ""
+
+msgid "启用懒加载"
+msgstr ""
+
+msgid "延迟加载图片和iframe内容"
+msgstr ""
+
+msgid "压缩输出"
+msgstr ""
+
+msgid "压缩HTML输出以减少传输大小"
+msgstr ""
+
+msgid "安全设置"
+msgstr ""
+
+msgid "启用IP限制"
+msgstr ""
+
+msgid "限制API调用频率（基于IP）"
+msgstr ""
+
+msgid "IP调用限制（每分钟）"
+msgstr ""
+
+msgid "启用CSRF保护"
+msgstr ""
+
+msgid "防止跨站请求伪造攻击"
+msgstr ""
+
+msgid "调试设置"
+msgstr ""
+
+msgid "启用调试模式"
+msgstr ""
+
+msgid "显示详细的错误和调试信息（仅用于开发）"
+msgstr ""
+
+msgid "启用日志记录"
+msgstr ""
+
+msgid "记录详细的操作日志"
+msgstr ""
+
+msgid "启用性能监控"
+msgstr ""
+
+msgid "监控插件性能和资源使用"
+msgstr ""
+
+msgid "数据管理"
+msgstr ""
+
+msgid "清除缓存"
+msgstr ""
+
+msgid "清除旧日志"
+msgstr ""
+
+msgid "导出数据"
+msgstr ""
+
+msgid "重置所有设置"
+msgstr ""
+
+msgid "缓存已清除！"
+msgstr ""
+
+msgid "已清除 %d 条旧日志！"
+msgstr ""
+
+msgid "设置已重置！"
+msgstr ""
+
+# ============ 系统信息 ============
+msgid "系统信息"
+msgstr ""
+
+msgid "PHP版本"
+msgstr ""
+
+msgid "WordPress版本"
+msgstr ""
+
+msgid "插件版本"
+msgstr ""
+
+msgid "数据库版本"
+msgstr ""
+
+msgid "兼容"
+msgstr ""
+
+msgid "不兼容"
+msgstr ""
+
+msgid "未安装"
+msgstr ""
+
+# ============ 提示信息 ============
+msgid "欢迎使用星耀云SEO专业版 v3.0.0 - 全新架构，性能更优，体验更好！"
+msgstr ""
+
+msgid "站点地图生成成功！"
+msgstr ""
+
+msgid "生成失败: %s"
+msgstr ""
+
+msgid "清除失败: %s"
+msgstr ""
+
+msgid "重建完成！共处理 %d 篇文章。"
+msgstr ""
+
+msgid "清除完成！"
+msgstr ""
+
+msgid "请手动到各大搜索引擎站长平台提交站点地图URL"
+msgstr ""
+
+msgid "确定要清除站点地图缓存吗？"
+msgstr ""
+
+msgid "确定要切换此关键词的状态吗？"
+msgstr ""
+
+msgid "确定要删除此关键词吗？此操作不可撤销！"
+msgstr ""
+
+msgid "确定要重建所有文章的内链吗？这可能需要一些时间。"
+msgstr ""
+
+msgid "确定要清除所有文章的内链吗？此操作不可撤销！"
+msgstr ""
+
+msgid "确定要清除30天前的日志吗？"
+msgstr ""
+
+msgid "确定要清除所有日志吗？此操作不可撤销！"
+msgstr ""
+
+msgid "确定要重置所有设置吗？此操作不可撤销！"
+msgstr ""
+
+msgid "确定要导出所有插件数据吗？"
+msgstr ""
+
+msgid "确定要清除所有缓存吗？"
+msgstr ""
+
+msgid "请求失败，请重试"
+msgstr ""
+
+# ============ 通知消息 ============
+msgid "通知"
+msgstr ""
+
+msgid "成功"
+msgstr ""
+
+msgid "警告"
+msgstr ""
+
+msgid "错误"
+msgstr ""
+
+msgid "信息"
+msgstr ""
+
+# ============ 时间相关 ============
+msgid "刚刚"
+msgstr ""
+
+msgid "%d分钟前"
+msgstr ""
+
+msgid "%d小时前"
+msgstr ""
+
+msgid "%d天前"
+msgstr ""
+
+msgid "%d个月前"
+msgstr ""
+
+msgid "%d年前"
+msgstr ""
+
+# ============ 控制面板 ============
+msgid "星耀云SEO专业版 - 控制面板"
+msgstr ""
+
+msgid "欢迎使用星耀云SEO专业版 v%s"
+msgstr ""
+
+msgid "全新架构，性能更优，体验更好！"
+msgstr ""
+
+msgid "待重试推送"
+msgstr ""
+
+msgid "推送失败"
+msgstr ""
+
+msgid "快捷操作"
+msgstr ""
+
+msgid "数据趋势"
+msgstr ""
+
+msgid "蜘蛛访问趋势（近7天）"
+msgstr ""
+
+msgid "流量趋势（近7天）"
+msgstr ""
+
+msgid "功能状态"
+msgstr ""
+
+msgid "功能模块"
+msgstr ""
+
+msgid "说明"
+msgstr ""
+
+msgid "自动推送到百度搜索引擎"
+msgstr ""
+
+msgid "自动推送到Google搜索引擎"
+msgstr ""
+
+msgid "自动推送到Bing搜索引擎"
+msgstr ""
+
+msgid "自动生成XML站点地图"
+msgstr ""
+
+msgid "自动为文章内容添加内链"
+msgstr ""
+
+msgid "追踪搜索引擎蜘蛛访问"
+msgstr ""
+
+msgid "统计网站访问流量"
+msgstr ""
+
+msgid "自动为图片添加Alt标签"
+msgstr ""
+
+msgid "蜘蛛访问"
+msgstr ""
+
+msgid "访问量"
+msgstr ""
+
+# ============ 日志页面 ============
+msgid "星耀云SEO - 操作日志"
+msgstr ""
+
+msgid "总日志数"
+msgstr ""
+
+msgid "流量记录"
+msgstr ""
+
+msgid "推送"
+msgstr ""
+
+msgid "流量"
+msgstr ""
+
+msgid "未知"
+msgstr ""
+
+msgid "获取失败"
+msgstr ""
+
+msgid "未知错误"
+msgstr ""
+
+msgid "清除中..."
+msgstr ""
+
+msgid "清除完成！共清除"
+msgstr ""
+
+msgid "条日志。"
+msgstr ""
+
+msgid "清除失败"
+msgstr ""
+
+msgid "导出中..."
+msgstr ""
+
+msgid "导出失败"
+msgstr ""
+
+# ============ 推送配置页面 ============
+msgid "星耀云SEO - 推送配置"
+msgstr ""
+
+msgid "百度站长平台"
+msgstr ""
+
+msgid "访问 %s 获取推送接口Token"
+msgstr ""
+
+msgid "访问 %s 生成API密钥"
+msgstr ""
+
+msgid "查看推送日志"
+msgstr ""
+
+# ============ 内链管理页面 ============
+msgid "星耀云SEO - 内链优化"
+msgstr ""
+
+msgid "删除失败"
+msgstr ""
+
+msgid "重建失败"
+msgstr ""
+
+msgid "篇文章。"
+msgstr ""
+
+# ============ 站点地图页面 ============
+msgid "星耀云SEO - 站点地图管理"
+msgstr ""
+
+msgid "查看地图"
+msgstr ""
+
+msgid "从未生成"
+msgstr ""
+
+# ============ 蜘蛛追踪页面 ============
+msgid "星耀云SEO - 蜘蛛追踪"
+msgstr ""
+
+msgid "蜘蛛访问占比"
+msgstr ""
+
+msgid "蜘蛛访问次数"
+msgstr ""
+
+msgid "暂无访问记录"
+msgstr ""
+
+msgid "IP地址"
+msgstr ""
+
+msgid "访问时间"
+msgstr ""
+
+# ============ 流量统计页面 ============
+msgid "星耀云SEO - 流量统计"
+msgstr ""
+
+msgid "设备类型分布"
+msgstr ""
+
+msgid "暂无数据"
+msgstr ""
+
+msgid "访问次数"
+msgstr ""
+
+# ============ 设置页面 ============
+msgid "星耀云SEO - 系统设置"
+msgstr ""
+
+msgid "插件语言"
+msgstr ""
+
+msgid "简体中文"
+msgstr ""
+
+msgid "选择插件界面显示语言"
+msgstr ""
+
+msgid "保存基本设置"
+msgstr ""
+
+msgid "保存元数据设置"
+msgstr ""
+
+msgid "保存性能设置"
+msgstr ""
+
+msgid "保存安全设置"
+msgstr ""
+
+msgid "保存调试设置"
+msgstr ""
+
+msgid "保存中..."
+msgstr ""
+
+msgid "网络错误，请重试"
+msgstr ""
+
+msgid "使用此图片"
+msgstr ""
+
+msgid "至"
+msgstr ""

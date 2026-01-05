@@ -1,0 +1,1148 @@
+# Translation of 星耀云SEO专业版 to English
+# This file is distributed under the same license as the 星耀云SEO专业版 package.
+msgid ""
+msgstr ""
+"Project-Id-Version: 星耀云SEO专业版 3.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/sgvps-cn\n"
+"POT-Creation-Date: 2025-01-03 00:00+0800\n"
+"PO-Revision-Date: 2025-01-03 00:00+0800\n"
+"Last-Translator: 星耀云 <support@sgvps.cn>\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Main plugin info
+msgctxt "Plugin Name"
+msgid "星耀云SEO专业版"
+msgstr "XingYao Cloud SEO Pro"
+
+msgctxt "Plugin Description"
+msgid "全新架构的WordPress SEO优化插件，支持搜索引擎推送、站点地图生成、元数据管理、内链优化、死链检测、蜘蛛追踪等核心功能。完美兼容PHP 7.2+和MySQL 5.6+环境。"
+msgstr "A brand new architecture WordPress SEO optimization plugin with core features including search engine push, sitemap generation, metadata management, internal link optimization, broken link detection, spider tracking, and more. Fully compatible with PHP 7.2+ and MySQL 5.6+ environments."
+
+msgctxt "Plugin Author"
+msgid "星耀云"
+msgstr "XingYao Cloud"
+
+# ============ Common Text ============
+msgid "控制面板"
+msgstr "Dashboard"
+
+msgid "配置推送"
+msgstr "Push Configuration"
+
+msgid "管理内链"
+msgstr "Manage Internal Links"
+
+msgid "查看日志"
+msgstr "View Logs"
+
+msgid "查看Sitemap"
+msgstr "View Sitemap"
+
+msgid "系统设置"
+msgstr "System Settings"
+
+msgid "保存设置"
+msgstr "Save Settings"
+
+msgid "保存"
+msgstr "Save"
+
+msgid "取消"
+msgstr "Cancel"
+
+msgid "删除"
+msgstr "Delete"
+
+msgid "编辑"
+msgstr "Edit"
+
+msgid "确定"
+msgstr "Confirm"
+
+msgid "取消操作"
+msgstr "Cancel"
+
+msgid "操作成功"
+msgstr "Operation Successful"
+
+msgid "操作失败"
+msgstr "Operation Failed"
+
+msgid "加载中"
+msgstr "Loading"
+
+msgid "处理中"
+msgstr "Processing"
+
+msgid "生成中"
+msgstr "Generating"
+
+msgid "删除中"
+msgstr "Deleting"
+
+# ============ Statistics ============
+msgid "总推送次数"
+msgstr "Total Pushes"
+
+msgid "成功推送"
+msgstr "Successful Pushes"
+
+msgid "蜘蛛访问（今日）"
+msgstr "Spider Visits (Today)"
+
+msgid "内链关键词"
+msgstr "Internal Link Keywords"
+
+msgid "站点地图"
+msgstr "Sitemap"
+
+msgid "元数据"
+msgstr "Metadata"
+
+# ============ Push Configuration ============
+msgid "推送配置"
+msgstr "Push Configuration"
+
+msgid "百度推送"
+msgstr "Baidu Push"
+
+msgid "Google推送"
+msgstr "Google Push"
+
+msgid "Bing推送"
+msgstr "Bing Push"
+
+msgid "API Token"
+msgstr "API Token"
+
+msgid "API Key"
+msgstr "API Key"
+
+msgid "启用"
+msgstr "Enable"
+
+msgid "禁用"
+msgstr "Disable"
+
+msgid "推送限制"
+msgstr "Push Limit"
+
+msgid "批量推送大小"
+msgstr "Batch Push Size"
+
+# ============ Sitemap ============
+msgid "站点地图"
+msgstr "Sitemap"
+
+msgid "生成站点地图"
+msgstr "Generate Sitemap"
+
+msgid "更新频率"
+msgstr "Update Frequency"
+
+msgid "默认优先级"
+msgstr "Default Priority"
+
+msgid "每小时"
+msgstr "Hourly"
+
+msgid "每天"
+msgstr "Daily"
+
+msgid "每周"
+msgstr "Weekly"
+
+msgid "每月"
+msgstr "Monthly"
+
+# ============ Internal Links ============
+msgid "内链管理"
+msgstr "Internal Links"
+
+msgid "关键词"
+msgstr "Keyword"
+
+msgid "目标链接"
+msgstr "Target URL"
+
+msgid "优先级"
+msgstr "Priority"
+
+msgid "添加关键词"
+msgstr "Add Keyword"
+
+msgid "批量添加"
+msgstr "Batch Add"
+
+msgid "每篇文章最大链接数"
+msgstr "Max Links Per Post"
+
+# ============ Logs ============
+msgid "推送记录"
+msgstr "Push Logs"
+
+msgid "搜索引擎"
+msgstr "Search Engine"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "状态"
+msgstr "Status"
+
+msgid "时间"
+msgstr "Time"
+
+msgid "成功"
+msgstr "Success"
+
+msgid "失败"
+msgstr "Failed"
+
+# ============ Spider Tracking ============
+msgid "蜘蛛追踪"
+msgstr "Spider Tracking"
+
+msgid "蜘蛛标识"
+msgstr "Spider ID"
+
+msgid "访问页面"
+msgstr "Visited Page"
+
+msgid "IP地址"
+msgstr "IP Address"
+
+msgid "访问时间"
+msgstr "Visit Time"
+
+# ============ Traffic ============
+msgid "流量统计"
+msgstr "Traffic Statistics"
+
+msgid "来源页面"
+msgstr "Referrer"
+
+msgid "访客IP"
+msgstr "Visitor IP"
+
+msgid "设备类型"
+msgstr "Device Type"
+
+msgid "首次访问"
+msgstr "First Visit"
+
+# ============ Settings ============
+msgid "系统设置"
+msgstr "System Settings"
+
+msgid "通用设置"
+msgstr "General Settings"
+
+msgid "高级设置"
+msgstr "Advanced Settings"
+
+msgid "图片优化"
+msgstr "Image Optimization"
+
+msgid "自动添加alt属性"
+msgstr "Auto Add Alt Attribute"
+
+msgid "清理旧日志"
+msgstr "Clean Old Logs"
+
+msgid "保留天数"
+msgstr "Retention Days"
+
+# ============ Dashboard ============
+msgid "欢迎使用星耀云SEO专业版"
+msgstr "Welcome to XingYao Cloud SEO Pro"
+
+msgid "快速开始"
+msgstr "Quick Start"
+
+msgid "配置搜索引擎推送"
+msgstr "Configure Search Engine Push"
+
+msgid "生成站点地图"
+msgstr "Generate Sitemap"
+
+msgid "添加内链关键词"
+msgstr "Add Internal Link Keywords"
+
+msgid "查看蜘蛛追踪"
+msgstr "View Spider Tracking"
+
+# ============ Messages ============
+msgid "设置已保存"
+msgstr "Settings Saved"
+
+msgid "站点地图生成成功"
+msgstr "Sitemap Generated Successfully"
+
+msgid "推送成功"
+msgstr "Push Successful"
+
+msgid "推送失败"
+msgstr "Push Failed"
+
+msgid "删除成功"
+msgstr "Deleted Successfully"
+
+msgid "删除失败"
+msgstr "Delete Failed"
+
+msgid "更新成功"
+msgstr "Updated Successfully"
+
+msgid "更新失败"
+msgstr "Update Failed"
+
+# ============ Errors ============
+msgid "错误"
+msgstr "Error"
+
+msgid "警告"
+msgstr "Warning"
+
+msgid "提示"
+msgstr "Notice"
+
+msgid "请填写所有必填字段"
+msgstr "Please fill in all required fields"
+
+msgid "无效的URL"
+msgstr "Invalid URL"
+
+msgid "无效的API Token"
+msgstr "Invalid API Token"
+
+msgid "权限不足"
+msgstr "Insufficient Permissions"
+
+
+# ============ New Translations - 2025-01-03 ============
+
+# Dashboard
+msgid "星耀云SEO专业版 - 控制面板"
+msgstr "XingYao Cloud SEO Pro - Dashboard"
+
+msgid "欢迎使用星耀云SEO专业版 v%s"
+msgstr "Welcome to XingYao Cloud SEO Pro v%s"
+
+msgid "全新架构，性能更优，体验更好！"
+msgstr "New architecture, better performance, better experience!"
+
+msgid "待重试推送"
+msgstr "Pending Retry"
+
+msgid "推送失败"
+msgstr "Push Failed"
+
+msgid "快捷操作"
+msgstr "Quick Actions"
+
+msgid "数据趋势"
+msgstr "Data Trends"
+
+msgid "蜘蛛访问趋势（近7天）"
+msgstr "Spider Visit Trends (Last 7 Days)"
+
+msgid "流量趋势（近7天）"
+msgstr "Traffic Trends (Last 7 Days)"
+
+msgid "功能状态"
+msgstr "Feature Status"
+
+msgid "功能模块"
+msgstr "Feature Module"
+
+msgid "说明"
+msgstr "Description"
+
+msgid "自动推送到百度搜索引擎"
+msgstr "Auto push to Baidu search engine"
+
+msgid "自动推送到Google搜索引擎"
+msgstr "Auto push to Google search engine"
+
+msgid "自动推送到Bing搜索引擎"
+msgstr "Auto push to Bing search engine"
+
+msgid "自动生成XML站点地图"
+msgstr "Auto generate XML sitemap"
+
+msgid "自动为文章内容添加内链"
+msgstr "Auto add internal links to post content"
+
+msgid "追踪搜索引擎蜘蛛访问"
+msgstr "Track search engine spider visits"
+
+msgid "统计网站访问流量"
+msgstr "Track website traffic"
+
+msgid "自动为图片添加Alt标签"
+msgstr "Auto add Alt tags to images"
+
+msgid "蜘蛛访问"
+msgstr "Spider Visits"
+
+msgid "访问量"
+msgstr "Visits"
+
+# Logs Page
+msgid "星耀云SEO - 操作日志"
+msgstr "XingYao Cloud SEO - Operation Logs"
+
+msgid "查看插件的所有操作日志，包括推送、蜘蛛访问、流量统计等。"
+msgstr "View all plugin operation logs, including push, spider visits, traffic statistics, etc."
+
+msgid "日志筛选"
+msgstr "Log Filter"
+
+msgid "日志类型"
+msgstr "Log Type"
+
+msgid "全部"
+msgstr "All"
+
+msgid "推送日志"
+msgstr "Push Logs"
+
+msgid "蜘蛛日志"
+msgstr "Spider Logs"
+
+msgid "流量日志"
+msgstr "Traffic Logs"
+
+msgid "错误日志"
+msgstr "Error Logs"
+
+msgid "时间范围"
+msgstr "Time Range"
+
+msgid "搜索关键词"
+msgstr "Search Keywords"
+
+msgid "URL、IP、消息等..."
+msgstr "URL, IP, message, etc..."
+
+msgid "筛选"
+msgstr "Filter"
+
+msgid "重置"
+msgstr "Reset"
+
+msgid "总日志数"
+msgstr "Total Logs"
+
+msgid "流量记录"
+msgstr "Traffic Records"
+
+msgid "日志列表"
+msgstr "Log List"
+
+msgid "没有找到符合条件的日志。"
+msgstr "No logs found matching the criteria."
+
+msgid "类型"
+msgstr "Type"
+
+msgid "内容"
+msgstr "Content"
+
+msgid "查看详情"
+msgstr "View Details"
+
+msgid "推送"
+msgstr "Push"
+
+msgid "流量"
+msgstr "Traffic"
+
+msgid "未知"
+msgstr "Unknown"
+
+msgid "引擎"
+msgstr "Engine"
+
+msgid "设备"
+msgstr "Device"
+
+msgid "批量操作"
+msgstr "Batch Operations"
+
+msgid "清除30天前的日志"
+msgstr "Clear logs older than 30 days"
+
+msgid "清除所有日志"
+msgstr "Clear all logs"
+
+msgid "导出日志"
+msgstr "Export Logs"
+
+msgid "日志详情"
+msgstr "Log Details"
+
+msgid "获取失败"
+msgstr "Failed to retrieve"
+
+msgid "未知错误"
+msgstr "Unknown error"
+
+msgid "清除中..."
+msgstr "Clearing..."
+
+msgid "清除完成！共清除"
+msgstr "Clearing complete! Cleared"
+
+msgid "条日志。"
+msgstr " logs."
+
+msgid "清除失败"
+msgstr "Clear failed"
+
+msgid "导出中..."
+msgstr "Exporting..."
+
+msgid "导出失败"
+msgstr "Export failed"
+
+msgid "确定要清除30天前的日志吗？"
+msgstr "Are you sure you want to clear logs older than 30 days?"
+
+msgid "确定要清除所有日志吗？此操作不可撤销！"
+msgstr "Are you sure you want to clear all logs? This action cannot be undone!"
+
+# Push Config Page
+msgid "星耀云SEO - 推送配置"
+msgstr "XingYao Cloud SEO - Push Configuration"
+
+msgid "配置各搜索引擎的API密钥，启用后新发布的文章将自动推送。"
+msgstr "Configure API keys for search engines. New posts will be automatically pushed when enabled."
+
+msgid "百度站长平台"
+msgstr "Baidu Webmaster Platform"
+
+msgid "访问 %s 获取推送接口Token"
+msgstr "Visit %s to get push API Token"
+
+msgid "访问 %s 生成API密钥"
+msgstr "Visit %s to generate API key"
+
+msgid "启用百度推送"
+msgstr "Enable Baidu Push"
+
+msgid "启用Google推送"
+msgstr "Enable Google Push"
+
+msgid "启用Bing推送"
+msgstr "Enable Bing Push"
+
+msgid "每次推送的最大数量（最多100条）"
+msgstr "Maximum number of URLs per push (max 100)"
+
+msgid "立即批量推送"
+msgstr "Batch Push Now"
+
+msgid "查看推送日志"
+msgstr "View Push Logs"
+
+# Internal Links Page
+msgid "星耀云SEO - 内链优化"
+msgstr "XingYao Cloud SEO - Internal Links"
+
+msgid "自动为文章内容中的关键词添加内链，提升网站SEO效果。"
+msgstr "Automatically add internal links to keywords in post content to improve SEO."
+
+msgid "内链设置"
+msgstr "Internal Link Settings"
+
+msgid "启用自动内链"
+msgstr "Enable Auto Internal Links"
+
+msgid "在文章内容中自动将关键词替换为链接"
+msgstr "Automatically replace keywords with links in post content"
+
+msgid "单篇文章最大链接数"
+msgstr "Max Links Per Post"
+
+msgid "每篇文章最多添加的内链数量"
+msgstr "Maximum number of internal links per post"
+
+msgid "同一关键词最大出现次数"
+msgstr "Max Same Keyword Occurrences"
+
+msgid "同一个关键词在文章中最多添加链接的次数"
+msgstr "Maximum times the same keyword can be linked in a post"
+
+msgid "添加nofollow属性"
+msgstr "Add nofollow Attribute"
+
+msgid "为内链添加rel=\"nofollow\"属性"
+msgstr "Add rel=\"nofollow\" attribute to internal links"
+
+msgid "在新窗口打开"
+msgstr "Open in New Window"
+
+msgid "内链在新窗口或新标签页中打开"
+msgstr "Open internal links in new window or tab"
+
+msgid "区分大小写"
+msgstr "Case Sensitive"
+
+msgid "关键词匹配时区分大小写"
+msgstr "Match keywords with case sensitivity"
+
+msgid "关键词管理"
+msgstr "Keyword Management"
+
+msgid "管理自动内链的关键词和对应的URL。"
+msgstr "Manage keywords and their target URLs for auto internal links."
+
+msgid "关键词"
+msgstr "Keyword"
+
+msgid "输入关键词"
+msgstr "Enter keyword"
+
+msgid "目标URL"
+msgstr "Target URL"
+
+msgid "关键词链接到的目标URL"
+msgstr "Target URL for the keyword link"
+
+msgid "链接标题"
+msgstr "Link Title"
+
+msgid "链接提示文本"
+msgstr "Link tooltip text"
+
+msgid "鼠标悬停时显示的提示文本"
+msgstr "Tooltip text shown on hover"
+
+msgid "添加关键词"
+msgstr "Add Keyword"
+
+msgid "已添加的关键词"
+msgstr "Added Keywords"
+
+msgid "暂无关键词，请添加。"
+msgstr "No keywords yet. Please add some."
+
+msgid "重建所有文章的内链"
+msgstr "Rebuild All Post Internal Links"
+
+msgid "清除所有文章的内链"
+msgstr "Clear All Post Internal Links"
+
+msgid "确定要切换此关键词的状态吗？"
+msgstr "Are you sure you want to toggle this keyword's status?"
+
+msgid "操作失败"
+msgstr "Operation failed"
+
+msgid "确定要删除此关键词吗？此操作不可撤销！"
+msgstr "Are you sure you want to delete this keyword? This action cannot be undone!"
+
+msgid "删除失败"
+msgstr "Delete failed"
+
+msgid "确定要重建所有文章的内链吗？这可能需要一些时间。"
+msgstr "Are you sure you want to rebuild all post internal links? This may take some time."
+
+msgid "处理中..."
+msgstr "Processing..."
+
+msgid "重建完成！共处理"
+msgstr "Rebuild complete! Processed"
+
+msgid "篇文章。"
+msgstr " posts."
+
+msgid "重建失败"
+msgstr "Rebuild failed"
+
+msgid "请求失败，请重试"
+msgstr "Request failed, please try again"
+
+msgid "确定要清除所有文章的内链吗？此操作不可撤销！"
+msgstr "Are you sure you want to clear all post internal links? This action cannot be undone!"
+
+msgid "清除完成！"
+msgstr "Clear complete!"
+
+# Sitemap Page
+msgid "星耀云SEO - 站点地图管理"
+msgstr "XingYao Cloud SEO - Sitemap Management"
+
+msgid "自动生成XML站点地图，帮助搜索引擎更好地索引您的网站内容。"
+msgstr "Automatically generate XML sitemap to help search engines better index your website content."
+
+msgid "站点地图信息"
+msgstr "Sitemap Information"
+
+msgid "站点地图URL"
+msgstr "Sitemap URL"
+
+msgid "查看地图"
+msgstr "View Sitemap"
+
+msgid "最后更新时间"
+msgstr "Last Updated"
+
+msgid "从未生成"
+msgstr "Never generated"
+
+msgid "包含URL数量"
+msgstr "URLs Count"
+
+msgid "文件大小"
+msgstr "File Size"
+
+msgid "生成设置"
+msgstr "Generation Settings"
+
+msgid "启用自动生成"
+msgstr "Enable Auto Generation"
+
+msgid "发布或更新内容时自动更新站点地图"
+msgstr "Automatically update sitemap when content is published or updated"
+
+msgid "包含文章"
+msgstr "Include Posts"
+
+msgid "包含页面"
+msgstr "Include Pages"
+
+msgid "包含分类"
+msgstr "Include Categories"
+
+msgid "包含标签"
+msgstr "Include Tags"
+
+msgid "默认更新频率"
+msgstr "Default Change Frequency"
+
+msgid "总是"
+msgstr "Always"
+
+msgid "每小时"
+msgstr "Hourly"
+
+msgid "每天"
+msgstr "Daily"
+
+msgid "每周"
+msgstr "Weekly"
+
+msgid "每月"
+msgstr "Monthly"
+
+msgid "每年"
+msgstr "Yearly"
+
+msgid "从不"
+msgstr "Never"
+
+msgid "默认优先级"
+msgstr "Default Priority"
+
+msgid "手动操作"
+msgstr "Manual Operations"
+
+msgid "立即生成站点地图"
+msgstr "Generate Sitemap Now"
+
+msgid "提交到搜索引擎"
+msgstr "Submit to Search Engines"
+
+msgid "清除站点地图缓存"
+msgstr "Clear Sitemap Cache"
+
+msgid "搜索引擎提交"
+msgstr "Search Engine Submission"
+
+msgid "将站点地图URL提交到各大搜索引擎，帮助它们更快地索引您的网站。"
+msgstr "Submit sitemap URL to major search engines to help them index your website faster."
+
+msgid "搜索引擎"
+msgstr "Search Engine"
+
+msgid "提交URL"
+msgstr "Submit URL"
+
+msgid "操作"
+msgstr "Action"
+
+msgid "百度"
+msgstr "Baidu"
+
+msgid "前往提交"
+msgstr "Go to Submit"
+
+msgid "生成中..."
+msgstr "Generating..."
+
+msgid "站点地图生成成功！"
+msgstr "Sitemap generated successfully!"
+
+msgid "生成失败"
+msgstr "Generation failed"
+
+msgid "确定要清除站点地图缓存吗？"
+msgstr "Are you sure you want to clear the sitemap cache?"
+
+msgid "缓存已清除！"
+msgstr "Cache cleared!"
+
+msgid "请手动到各大搜索引擎站长平台提交站点地图URL"
+msgstr "Please manually submit the sitemap URL to search engine webmaster platforms"
+
+# Spider Tracking Page
+msgid "星耀云SEO - 蜘蛛追踪"
+msgstr "XingYao Cloud SEO - Spider Tracking"
+
+msgid "追踪和统计搜索引擎蜘蛛的访问情况，了解网站收录状态。"
+msgstr "Track and analyze search engine spider visits to understand website indexing status."
+
+msgid "总访问次数"
+msgstr "Total Visits"
+
+msgid "今日访问"
+msgstr "Today's Visits"
+
+msgid "本周访问"
+msgstr "This Week's Visits"
+
+msgid "蜘蛛种类"
+msgstr "Spider Types"
+
+msgid "访问趋势（最近7天）"
+msgstr "Visit Trends (Last 7 Days)"
+
+msgid "蜘蛛访问占比"
+msgstr "Spider Visit Distribution"
+
+msgid "搜索引擎统计"
+msgstr "Search Engine Statistics"
+
+msgid "占比"
+msgstr "Percentage"
+
+msgid "最后访问"
+msgstr "Last Visit"
+
+msgid "最近访问记录"
+msgstr "Recent Visit Records"
+
+msgid "筛选搜索引擎"
+msgstr "Filter by Search Engine"
+
+msgid "蜘蛛访问次数"
+msgstr "Spider Visit Count"
+
+msgid "暂无访问记录"
+msgstr "No visit records"
+
+msgid "IP地址"
+msgstr "IP Address"
+
+msgid "访问时间"
+msgstr "Visit Time"
+
+# Traffic Page
+msgid "星耀云SEO - 流量统计"
+msgstr "XingYao Cloud SEO - Traffic Statistics"
+
+msgid "统计和分析网站访问流量，了解用户行为和访问来源。"
+msgstr "Track and analyze website traffic to understand user behavior and traffic sources."
+
+msgid "总访问量"
+msgstr "Total Visits"
+
+msgid "新访客"
+msgstr "New Visitors"
+
+msgid "独立IP"
+msgstr "Unique IPs"
+
+msgid "设备统计"
+msgstr "Device Statistics"
+
+msgid "桌面端"
+msgstr "Desktop"
+
+msgid "移动端"
+msgstr "Mobile"
+
+msgid "平板"
+msgstr "Tablet"
+
+msgid "设备类型分布"
+msgstr "Device Type Distribution"
+
+msgid "暂无数据"
+msgstr "No data"
+
+msgid "访问来源"
+msgstr "Traffic Sources"
+
+msgid "来源"
+msgstr "Source"
+
+msgid "访问次数"
+msgstr "Visit Count"
+
+msgid "直接访问"
+msgstr "Direct Visit"
+
+# Settings Page
+msgid "星耀云SEO - 系统设置"
+msgstr "XingYao Cloud SEO - System Settings"
+
+msgid "配置插件的全局设置和选项。"
+msgstr "Configure global plugin settings and options."
+
+msgid "基本设置"
+msgstr "Basic Settings"
+
+msgid "插件语言"
+msgstr "Plugin Language"
+
+msgid "简体中文"
+msgstr "Simplified Chinese"
+
+msgid "选择插件界面显示语言"
+msgstr "Select plugin interface display language"
+
+msgid "网站名称"
+msgstr "Site Name"
+
+msgid "用于SEO标题的网站名称"
+msgstr "Site name used for SEO titles"
+
+msgid "网站描述"
+msgstr "Site Description"
+
+msgid "网站的默认描述信息"
+msgstr "Default description for the website"
+
+msgid "网站关键词"
+msgstr "Site Keywords"
+
+msgid "多个关键词用逗号分隔"
+msgstr "Separate multiple keywords with commas"
+
+msgid "默认OG图片"
+msgstr "Default OG Image"
+
+msgid "选择图片"
+msgstr "Select Image"
+
+msgid "社交媒体分享时使用的默认图片"
+msgstr "Default image used when sharing on social media"
+
+msgid "保存基本设置"
+msgstr "Save Basic Settings"
+
+msgid "元数据设置"
+msgstr "Metadata Settings"
+
+msgid "标题格式"
+msgstr "Title Format"
+
+msgid "可用标签: %title%, %site_name%, %category%, %date%"
+msgstr "Available tags: %title%, %site_name%, %category%, %date%"
+
+msgid "描述格式"
+msgstr "Description Format"
+
+msgid "可用标签: %excerpt%, %content%"
+msgstr "Available tags: %excerpt%, %content%"
+
+msgid "标题最大长度"
+msgstr "Max Title Length"
+
+msgid "标题的最大字符数（推荐60）"
+msgstr "Maximum characters for title (recommended 60)"
+
+msgid "描述最大长度"
+msgstr "Max Description Length"
+
+msgid "描述的最大字符数（推荐160）"
+msgstr "Maximum characters for description (recommended 160)"
+
+msgid "保存元数据设置"
+msgstr "Save Metadata Settings"
+
+msgid "性能设置"
+msgstr "Performance Settings"
+
+msgid "启用缓存"
+msgstr "Enable Cache"
+
+msgid "启用缓存以提高性能"
+msgstr "Enable caching to improve performance"
+
+msgid "缓存时长（秒）"
+msgstr "Cache Duration (seconds)"
+
+msgid "缓存数据的保留时间（秒）"
+msgstr "How long to keep cached data (seconds)"
+
+msgid "启用懒加载"
+msgstr "Enable Lazy Loading"
+
+msgid "延迟加载图片和iframe内容"
+msgstr "Lazy load images and iframe content"
+
+msgid "压缩输出"
+msgstr "Compress Output"
+
+msgid "压缩HTML输出以减少传输大小"
+msgstr "Compress HTML output to reduce transfer size"
+
+msgid "保存性能设置"
+msgstr "Save Performance Settings"
+
+msgid "安全设置"
+msgstr "Security Settings"
+
+msgid "启用IP限制"
+msgstr "Enable IP Limit"
+
+msgid "限制API调用频率（基于IP）"
+msgstr "Limit API call frequency (IP-based)"
+
+msgid "IP调用限制（每分钟）"
+msgstr "IP Rate Limit (per minute)"
+
+msgid "启用CSRF保护"
+msgstr "Enable CSRF Protection"
+
+msgid "防止跨站请求伪造攻击"
+msgstr "Prevent cross-site request forgery attacks"
+
+msgid "保存安全设置"
+msgstr "Save Security Settings"
+
+msgid "调试设置"
+msgstr "Debug Settings"
+
+msgid "启用调试模式"
+msgstr "Enable Debug Mode"
+
+msgid "显示详细的错误和调试信息（仅用于开发）"
+msgstr "Show detailed error and debug information (development only)"
+
+msgid "启用日志记录"
+msgstr "Enable Logging"
+
+msgid "记录详细的操作日志"
+msgstr "Record detailed operation logs"
+
+msgid "启用性能监控"
+msgstr "Enable Performance Monitoring"
+
+msgid "监控插件性能和资源使用"
+msgstr "Monitor plugin performance and resource usage"
+
+msgid "保存调试设置"
+msgstr "Save Debug Settings"
+
+msgid "数据管理"
+msgstr "Data Management"
+
+msgid "清除缓存"
+msgstr "Clear Cache"
+
+msgid "清除旧日志"
+msgstr "Clear Old Logs"
+
+msgid "导出数据"
+msgstr "Export Data"
+
+msgid "重置所有设置"
+msgstr "Reset All Settings"
+
+msgid "保存中..."
+msgstr "Saving..."
+
+msgid "网络错误，请重试"
+msgstr "Network error, please try again"
+
+msgid "使用此图片"
+msgstr "Use this image"
+
+msgid "确定要清除所有缓存吗？"
+msgstr "Are you sure you want to clear all cache?"
+
+msgid "确定要重置所有设置吗？此操作不可撤销！"
+msgstr "Are you sure you want to reset all settings? This action cannot be undone!"
+
+msgid "至"
+msgstr "to"
+
+# System Info
+msgid "系统信息"
+msgstr "System Information"
+
+msgid "PHP版本"
+msgstr "PHP Version"
+
+msgid "WordPress版本"
+msgstr "WordPress Version"
+
+msgid "插件版本"
+msgstr "Plugin Version"
+
+msgid "数据库版本"
+msgstr "Database Version"
+
+msgid "兼容"
+msgstr "Compatible"
+
+msgid "不兼容"
+msgstr "Incompatible"
+
+msgid "未安装"
+msgstr "Not Installed"
+
+msgid "已启用"
+msgstr "Enabled"
+
+msgid "未启用"
+msgstr "Disabled"
+
+msgid "状态"
+msgstr "Status"
+
+msgid "启用"
+msgstr "Enable"
+
+msgid "禁用"
+msgstr "Disable"
+
+msgid "保存设置"
+msgstr "Save Settings"
+
+msgid "成功"
+msgstr "Success"
+
+msgid "失败"
+msgstr "Failed"
+
+msgid "警告"
+msgstr "Warning"
+
+msgid "错误"
+msgstr "Error"
+
+msgid "蜘蛛"
+msgstr "Spider"
